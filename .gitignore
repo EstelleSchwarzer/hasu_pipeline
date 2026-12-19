@@ -1,0 +1,35 @@
+# Text-only by default. Add new source formats explicitly; never whitelist renders.
+*
+!*/
+!.gitignore
+!.gitattributes
+!*.md
+!*.txt
+!*.csv
+!*.json
+!*.yml
+!*.yaml
+!*.toml
+!*.py
+!*.sh
+
+# Local-only, including text files in these locations.
+.env*
+*.local.*
+*credentials*
+*secret*
+private/
+.local/
+.venv/
+.cache/
+__pycache__/
+node_modules/
+models/
+input/
+output/
+renders/
+raw/
+cache/
+logs/
+.vscode/
+.idea/
