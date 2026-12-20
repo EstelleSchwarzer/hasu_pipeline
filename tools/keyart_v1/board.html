@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Dream Believers · 原画审片台</title>
+<style>
+:root{--ink:#242838;--muted:#696f7f;--paper:#faf9f6;--line:#deded9;--green:#086855;--peach:#ffe6d7;--wine:#8b3356}
+*{box-sizing:border-box} body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.65 'Noto Sans CJK SC','Microsoft YaHei',sans-serif} main{width:min(1240px,92%);margin:24px auto 46px}
+header,.row,footer,nav,.cap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap} header{padding-bottom:14px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em}.mark{height:24px;width:24px;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#eda77c 46%,transparent 47% 53%,#775687 54%)}
+small,.sub,footer{font-size:13px;color:var(--muted)}.code,code,.beat,.tag{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.04em}.tag{color:var(--green);background:#e0f0e8;border-radius:15px;padding:4px 11px}
+h1,h2,p,figure,pre{margin:0}h1{font:normal 40px/1.2 Georgia,serif;letter-spacing:-.03em;margin:22px 0 5px} h2{font-size:20px;letter-spacing:.01em}.title{align-items:end;margin-bottom:23px}.title p{color:var(--muted)}
+button,select{font:inherit;background:white;color:var(--ink);cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:8px 14px}button:hover{border-color:#756686}button:focus-visible,select:focus-visible{outline:3px solid #aa7592;outline-offset:3px}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#beats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}#beats button{text-align:left;display:flex;gap:12px;align-items:center;padding:12px 16px;font-weight:bold}#beats .beat{color:var(--wine);background:#f9e7ed;border-radius:5px;padding:3px 7px}#beats small{margin-left:auto;font-weight:400}#beats [aria-pressed=true] small{color:#dfdfe6}#beats [aria-pressed=true] .beat{background:var(--peach)}
+.columns{display:grid;grid-template-columns:1.23fr 1fr;gap:24px;align-items:start}#display{width:100%;aspect-ratio:16/9;object-fit:contain;display:block;background:#1f2334;border-radius:10px;cursor:zoom-in}.cap{margin-top:10px}.cap select{font-size:13px;max-width:100%;padding:5px 8px}.cap span{color:var(--wine);font-size:13px}
+article{background:white;border:1px solid var(--line);border-radius:12px;padding:20px 22px}article p{margin-top:8px;font-size:15px;line-height:1.8}article .sub{margin-top:13px;font-weight:bold}article .row:last-child{border-top:1px solid var(--line);padding-top:14px;margin-top:16px;justify-content:start}article button{font-size:14px}.primary{color:white;background:var(--green);border-color:var(--green)}#feedback{color:var(--green)}#candidate{overflow-wrap:anywhere;font-size:13px;margin-top:8px;color:var(--green)}
+#compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:14px;margin-top:14px}#compare button{width:100%;padding:0;overflow:hidden;text-align:left}#compare img{width:100%;aspect-ratio:16/9;object-fit:contain;display:block;background:var(--ink)}#compare span{display:block;padding:6px 11px;font-size:14px}#compare button.pick{outline:2px solid var(--green)}
+section{margin-top:24px;border-top:1px solid var(--line);padding-top:20px}#refs{margin-top:13px;display:grid;grid-template-columns:repeat(3,1.5fr) repeat(2,1fr);gap:13px}#refs button{padding:0;border-radius:9px;display:block;width:100%;overflow:hidden;cursor:zoom-in}#refs img{display:block;width:100%;height:clamp(110px,11vw,151px);object-fit:cover}#refs figure:nth-child(n+4) img{object-fit:contain}figcaption{font-size:14px;font-weight:600;margin:7px 0 2px}#refs .code{color:var(--wine);margin-right:6px}#refs p{font-size:13px;line-height:1.6;color:var(--muted)}
+details{margin-top:24px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:white}summary{cursor:pointer;padding:12px 17px;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.9 'Noto Sans CJK SC',sans-serif;padding:18px;background:#f1f1ed}footer{margin-top:20px}code{overflow-wrap:anywhere}dialog{max-width:96vw;max-height:95vh;padding:12px;border:none;border-radius:12px;color:var(--ink)}dialog::backdrop{background:#101425c9}dialog img{display:block;max-width:90vw;max-height:76vh;margin:8px auto}#close{padding:3px 11px}
+@media(max-width:880px){.columns{grid-template-columns:1fr;gap:14px}#refs{grid-template-columns:repeat(2,1fr)}#refs img{height:20vw}#beats button{display:block;text-align:center;padding:9px 4px;font-size:14px}#beats .beat{display:block;width:fit-content;margin:0 auto 3px}#beats small{display:block;font-size:11px}h1{font-size:34px}.title{gap:6px}article{padding:16px}.title .code{font-size:11px}header{gap:5px}}
+#screen{position:relative;overflow:hidden;border-radius:10px}#before,#divider{position:absolute;inset:0;pointer-events:none;width:100%;height:100%}#divider{width:2px;background:white;box-shadow:0 0 4px #24153077}#wipe:not([hidden]){display:flex;gap:10px;align-items:center;margin-top:10px;font-size:13px}#wipe input{min-width:0;flex:1;accent-color:var(--green);cursor:ew-resize}#wipe button{padding:3px 11px}.columns>figure,article{min-width:0}#display[hidden]{display:none}
+</style>
+<main>
+<header><div class="brand"><span class="mark"></span>莲之空传统AI部　/　原画审片台</div><span class="tag">✓　五张参考已校验　·　离线快照</span></header>
+<div class="row title"><div><h1>Dream Believers</h1><p id="subtitle"></p></div><div class="code" id="settings"></div></div>
+<nav id="beats" aria-label="切换拍位"></nav>
+<div class="columns">
+<figure>
+<div id="screen"><img id="display" alt="原画对照" role="button" tabindex="0"><img id="before" alt="" hidden><i id="divider" hidden></i></div>
+<div class="cap"><select id="images" aria-label="切换原画与对照图"></select><span id="kind"></span></div>
+<div id="wipe" hidden><span>现场</span><input type="range" min="0" max="100" value="0" aria-label="拖动划线比较现场与原画"><span>原画</span><button id="half">分屏</button></div>
+<div id="candidate"></div></figure>
+<article><div class="row"><h2 id="beat"></h2><div id="frames" class="code"></div></div>
+<div class="sub">右手动作</div><p id="pose"></p><div class="sub">表情与视线</div><p id="expression"></p>
+<div class="row"><button id="copy" class="primary">复制完整请求</button><button id="prompt">复制提示词</button><small id="feedback" role="status"></small></div></article>
+</div>
+<section id="takes" hidden><div class="row"><h2>候选联看</h2><small>对比三拍五官、线色与持麦手 · 点图回到该拍</small></div><div id="compare"></div></section>
+<section><div class="row"><h2>本拍五张输入</h2><small>顺序不可交换 · 点图放大 · 预览图不用于生成</small></div><div id="refs"></div></section>
+<details id="full"><summary>查看本拍完整提示词与工具参数</summary><pre id="args"></pre></details>
+<footer><span>内部审阅 · 仓外素材 · 不联网、不发图、不改变审核状态</span><code id="hash"></code></footer>
+</main>
+<dialog id="zoom"><div class="row"><b id="caption"></b><button id="close">关闭</button></div><img id="big" alt="放大对照图"></dialog>
+<script>
+const data=/*__BOARD__*/null;
+const $=id=>document.getElementById(id), {lock}=data;
+const el=(tag,str,cls='')=>{const node=document.createElement(tag);node.textContent=str;node.className=cls;return node};
+const live=Object.keys(data.live).length>0;
+const labels=live?['Fes · 目标原帧','同镜 · 九帧顺序','花帆与梢 · 五官','线色与轮廓光','三人 · 演出服']:['花帆 · 脸与发束','梢 · 脸与头饰','线色与轮廓光','花帆 · 演出服','梢 · 演出服'];
+function zoom(img,caption){$('big').src=img;$('caption').textContent=caption;$('zoom').showModal()}
+$('close').onclick=()=>$('zoom').close();$('display').onclick=()=>zoom($('display').src,$('images').selectedOptions[0].textContent);
+$('display').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('display').click()}};
+$('subtitle').textContent=`${live?'慈 × 花帆 × 梢':'花帆 × 梢'}　/　${lock.shot} · ${lock.revision}　/　${data.candidates.length} 张正式候选`;
+$('hash').textContent='LOCK　'+data.sha.slice(0,16);
+function showRefs(refs){
+  $('refs').replaceChildren();
+  refs.forEach((ref,i)=>{
+    const card=el('figure',''), button=el('button',''), image=new Image(), cap=el('figcaption','');
+    image.src=ref.src;image.alt=labels[i];button.append(image);button.onclick=()=>zoom(ref.src,`图 ${i+1} · ${labels[i]}`);
+    cap.append(el('span',`0${i+1}`,'code'),labels[i]); card.append(button,cap,el('p',ref.role));$('refs').append(card);
+  });
+}
+const states={approve:'已采用',reject:'已退回'};
+$('takes').hidden=!data.candidates.length;
+for(const item of data.candidates){
+  const tile=el('button',''),img=new Image();img.src=item.src;img.alt=item.beat+' 原画候选';
+  const label=`${item.beat}　${lock.beats[item.beat].label}　/　${states[item.review?.decision]||'待审'}`;
+  tile.append(img,el('span',label));tile.title=item.asset_id;
+  if(item.review?.decision==='approve')tile.className='pick';
+  tile.onclick=()=>{select(item.beat,item.asset_id);$('beats').scrollIntoView({block:'start'})};
+  $('compare').append(tile);
+}
+const split=$('wipe').querySelector('input');
+function wipe(){
+  const p=Number(split.value);
+  $('before').style.clipPath=`inset(0 ${100-p}% 0 0)`;
+  $('divider').style.left=p+'%';$('divider').hidden=$('wipe').hidden||p===0||p===100;
+  $('half').textContent=p===0?'分屏':'看原画';
+}
+split.oninput=wipe;
+$('half').onclick=()=>{split.value=split.value==='0'?'50':'0';wipe()};
+function select(id,asset){
+  const req=lock.requests[id], info=lock.beats[id];
+  for(const b of $('beats').children)b.setAttribute('aria-pressed',String(b.dataset.beat===id));
+  const refs=live?[data.live[id],...data.refs]:data.refs;
+  showRefs(refs);
+  $('settings').textContent=[req.model,req.size.replace('x',' × '),'质量 '+(req.quality||'会话默认'),req.background].join('　/　');
+  $('beat').textContent=`${id}　${info.label}`;$('frames').textContent=`Fes ${info.fes_frame}　·　OP ${info.op_frame}`;
+  const [pose,expression]=req.prompt.split('\n').slice(-2);
+  $('pose').textContent=pose.replace(/^这一拍：/,'');$('expression').textContent=expression.replace(/^表情与视线：/,'');
+  $('feedback').textContent='';$('args').textContent=JSON.stringify(req,null,2);
+  $('copy').onclick=()=>copy($('args').textContent);$('prompt').onclick=()=>copy(req.prompt);
+  const inputs=live?[{...refs[0],label:`Fes 原帧 · ${info.fes_frame}`},{...refs[1],label:'本镜头 · 九帧顺序'}]:[];
+  const candidates=data.candidates.filter(c=>c.beat===id), trials=data.trials.filter(t=>t.beat===id);
+  const images=[...candidates,...trials,...inputs,...data.masters];
+  $('images').replaceChildren();
+  images.forEach((item,i)=>$('images').add(new Option(item.label?.split('（')[0]||`${id} 候选 ${i+1} · ${states[item.review?.decision]||'待审'}`,String(i))));
+  $('images').onchange=()=>{
+    const item=images[$('images').selectedIndex]; $('display').hidden=!item;
+    if(!item){$('kind').textContent='暂无图片';return}
+    $('display').src=item.src;
+    $('kind').textContent=item.style?'画风已确认 · 非正式交接':item.trial?'试样 · 未审定':item.slot?'现场输入 · 非生成稿':item.label?'历史对照 · 非本轮生成':'本轮原画 · '+(states[item.review?.decision]||'待审');
+    $('candidate').textContent=item.style?'拖动滑杆检查构图。此原画用作画风基准与 H3 试片参考。':item.trial?'滑动对照原帧与试样。仅供比较，未写入生产回执。':item.asset_id?item.asset_id+'　'+(item.review?.reason||'待人工审核'):'';
+    const canCompare=live && (item.trial || item.asset_id);
+    $('wipe').hidden=$('before').hidden=!canCompare;
+    if(canCompare)$('before').src=data.live[id].src;
+    split.value='0';wipe();
+  };
+  if(asset)$('images').selectedIndex=images.findIndex(x=>x.asset_id===asset);
+  $('images').onchange();
+}
+for(const [id,info] of Object.entries(lock.beats)){
+  const b=el('button',''),takes=data.candidates.filter(c=>c.beat===id);b.dataset.beat=id;
+  const state=takes.some(c=>c.review?.decision==='approve')?'已采用':takes.some(c=>!c.review)?'待审核':takes.length?'已退回':data.trials.some(t=>t.beat===id&&t.style)?'画风基准':data.trials.some(t=>t.beat===id)?'有试样':'待出图';
+  b.append(el('span',id,'beat'),info.label,el('small',state));b.onclick=()=>select(id);$('beats').append(b);
+}
+async function copy(str){
+  try{await navigator.clipboard.writeText(str)}catch{
+    const t=document.createElement('textarea');t.value=str;document.body.append(t);t.select();
+    const ok=document.execCommand('copy');t.remove();if(!ok){$('full').open=true;$('feedback').textContent='请从下方手动复制';return}
+  }$('feedback').textContent='已复制';
+}
+select(lock.beats.B03?'B03':Object.keys(lock.beats)[0]);
+</script>
+</html>

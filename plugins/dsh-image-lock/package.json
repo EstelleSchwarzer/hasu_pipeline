@@ -1,0 +1,14 @@
+{
+  "name": "dsh-image-lock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "按会话校验 DSH 原画请求锁并保存最小回执",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json"
+  },
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test test.mjs" }
+}
