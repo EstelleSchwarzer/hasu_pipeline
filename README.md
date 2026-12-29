@@ -1,9 +1,10 @@
 # 莲之空传统AI部 · 制作工具链
 
-这里维护跨作品共用的提示词、ComfyUI 配置和离线检查工具。仓库名 `hasu_pipeline-` 末尾有一个连字符。
+这里维护跨作品共用的提示词、ComfyUI 配置和离线检查工具。
 
 | 想做什么 | 从这里开始 |
 | --- | --- |
+| 24 fps 对话戏 | [动作线稿与双采](workflows/h3-sv3-motion.md) · [模型配置](profiles/h3-sv3-motion.json) · [单镜绑定](tools/h3_motion.py) · [整段预检](tools/h3_sequence.py) |
 | Dream Believers 原画（默认 Fes v2） | [操作手册](<tools/keyart_v1/README.md>) · [Fes 片段取帧](<tools/fes_part.py>) · [现场版配置](<profiles/gpt_image_fes_v2.json>) · [模板](<prompts/tasks/live_fes_v02.txt>) |
 | GPT Image 请求锁 | [原画 CLI](<tools/keyart.py>) · [DSH 会话拦截器](<plugins/dsh-image-lock/README.md>)，旧双人版需显式选 v1 |
 | B03 画风试片 | [H3 条件准备](<tools/h3_fes.py>) · [原速合成](<tools/finish_fes.py>) · [工作流约定](<workflows/README.md>)，不触发线上任务 |
@@ -18,11 +19,11 @@
 
 ```bash
 git lfs install
-git clone git@github.com:hasu-trad-ai-club/hasu_pipeline-.git
+git clone git@github.com:hasu-trad-ai-club/hasu_pipeline.git
 GIT_LFS_SKIP_SMUDGE=1 git clone git@github.com:hasu-trad-ai-club/hasu_art_library.git
 GIT_LFS_SKIP_SMUDGE=1 git clone git@github.com:hasu-trad-ai-club/event_record_anime_103.git
 git -C hasu_art_library lfs pull --include='styles/winter_v01/**'
-python3 hasu_pipeline-/tools/check_shot.py event_record_anime_103/episodes/E00/shots/T01
+python3 hasu_pipeline/tools/check_shot.py event_record_anime_103/episodes/E00/shots/T01
 ```
 
 [检查工具](<tools/check_shot.py>) 用标准库离线核对镜头卡、API 图、选帧表和配置，不会下载模型、提交任务或写入媒体。通过检查不等于素材齐备或美术验收通过。先按作品的依赖锁选对两个仓库的版本，再开始复核。
