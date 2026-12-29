@@ -1,0 +1,8 @@
+{
+  "schema": "hasu.image-profile/v1",
+  "tool": "codex_image_generate",
+  "settings": {"model": "gpt-image-2", "size": "1792x1008", "background": "opaque"},
+  "slots": ["fes_frame", "fes_part", "faces", "light_and_ink", "costumes"],
+  "style": "prompts/style/movie_fes_v02.txt",
+  "template": "prompts/tasks/live_fes_v02.txt"
+}

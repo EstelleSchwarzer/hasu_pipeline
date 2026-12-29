@@ -1,0 +1,13 @@
+{
+  "schema": "hasu.image-profile/v1",
+  "tool": "codex_image_generate",
+  "settings": {
+    "model": "gpt-image-2",
+    "quality": "auto",
+    "size": "1792x1008",
+    "background": "opaque"
+  },
+  "slots": ["left_face", "right_face", "light_and_ink", "left_costume", "right_costume"],
+  "style": "prompts/style/movie_v01.txt",
+  "template": "prompts/tasks/live_duo_v01.txt"
+}

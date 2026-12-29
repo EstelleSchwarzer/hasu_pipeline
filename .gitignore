@@ -12,6 +12,9 @@
 !*.toml
 !*.py
 !*.sh
+!/plugins/dsh-image-lock/*.mjs
+!/plugins/dsh-image-lock/**/*.mjs
+!/tools/keyart_v1/board.html
 
 # Local-only, including text files in these locations.
 .env*

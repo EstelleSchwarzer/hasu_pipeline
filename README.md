@@ -4,7 +4,10 @@
 
 | 想做什么 | 从这里开始 |
 | --- | --- |
-| 准备原画 | [参考图顺序与提示词模板](<prompts/key-art.md>) |
+| Dream Believers 原画（默认 Fes v2） | [操作手册](<tools/keyart_v1/README.md>) · [Fes 片段取帧](<tools/fes_part.py>) · [现场版配置](<profiles/gpt_image_fes_v2.json>) · [模板](<prompts/tasks/live_fes_v02.txt>) |
+| GPT Image 请求锁 | [原画 CLI](<tools/keyart.py>) · [DSH 会话拦截器](<plugins/dsh-image-lock/README.md>)，旧双人版需显式选 v1 |
+| B03 画风试片 | [H3 条件准备](<tools/h3_fes.py>) · [原速合成](<tools/finish_fes.py>) · [工作流约定](<workflows/README.md>)，不触发线上任务 |
+| 其他原画 | [参考图顺序与提示词模板](<prompts/key-art.md>)（通用建议，不替换已锁定的五图） |
 | 选择工作流 | [原生 H3 与 Director 的分工](<workflows/README.md>) · [H3 实测参数](<profiles/h3-guided.json>) |
 | 查看设定 | [美术库](<https://github.com/hasu-trad-ai-club/hasu_art_library>)，作品需锁定具体提交 |
 | 接手一镜 | [103 期工程](<https://github.com/hasu-trad-ai-club/event_record_anime_103>)，示例为 E00 连续镜头 T01 |
