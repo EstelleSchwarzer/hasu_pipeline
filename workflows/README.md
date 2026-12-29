@@ -10,6 +10,8 @@
 
 [H3 Singularity V3 动作线稿与双采](h3-sv3-motion.md) 适合已有空间预演和对白母带的镜头。[API 模板](h3-sv3-motion.api.json) 使用两张全局图、一条动态线稿、原声音频引导。预检不会启动 ComfyUI。此配置与下方演唱会片段分别维护。
 
+需要跨镜传递动作或给一句对白安排多张定时原画时，查看[从预演到双采成片](h3-dialogue.md)。包括可逆的原生图绑定、导演台时间线验收、素材与剪辑校验。
+
 ## Dream Believers / DB103_B 现场试片
 
 用 [H3 条件准备工具](<../tools/h3_fes.py>) 验证作品仓的画风选择、请求锁、本地原件、现场 PTS 和母带。按原序取本镜的全部画面给 `MiniMaxH3ReferenceToVideo`，画风原件同时作为全局图和 `MiniMaxH3AddGuide` 的定时原画。模型内的条件音与最后封装的歌声不是同一条音轨。
