@@ -33,3 +33,7 @@ python3 hasu_pipeline/tools/check_shot.py event_record_anime_103/episodes/E00/sh
 - 先审静帧，再审配音预演，最后做单镜补拍。分镜行、连续镜头、生成条分别编号。帧从 0 起，区间左闭右开，帧率用分数表示。
 - 共享规则放本仓，角色与场景放美术库，展开后的提示词、逐镜图和剪辑决定放作品仓。改模板时同时说明适用镜型和验证过的镜头。
 - 不提交本机配置、令牌、绝对路径、模型权重、音视频、含媒体的工作流包或运行日志。此仓只收文本，支持的后缀见 [提交白名单](<.gitignore>)。
+
+## H3 对白工具许可
+
+本次新增的 H3 对白脚本、工作流模板、配置和文档中的原创部分采用 [MITNC-1.0（MIT + No Claude）](LICENSE-MITNC.md)。范围包括 `tools/h3_{motion,sequence,keys,dialogue}.py`、`tools/test_h3_dialogue.py`、`profiles/h3-sv3-motion.json` 和 [对白手册](workflows/h3-dialogue.md)所列的本次新增模板。仓库既有代码、外部模型和插件保留原有权利。
