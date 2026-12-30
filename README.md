@@ -14,7 +14,7 @@
 
 ## 从空目录开始
 
-需要 Git、Git LFS、Python 3.10+ 和三个私有仓的读取权限。以下命令在同一个父目录执行；先只克隆工程，暂不下载大图。
+需要 Git、Git LFS、Python 3.10+ 和三个公开仓的读取权限。以下命令在同一个父目录执行；先只克隆工程，暂不下载大图。
 
 ```bash
 git lfs install
@@ -32,3 +32,9 @@ python3 hasu_pipeline-/tools/check_shot.py event_record_anime_103/episodes/E00/s
 - 先审静帧，再审配音预演，最后做单镜补拍。分镜行、连续镜头、生成条分别编号。帧从 0 起，区间左闭右开，帧率用分数表示。
 - 共享规则放本仓，角色与场景放美术库，展开后的提示词、逐镜图和剪辑决定放作品仓。改模板时同时说明适用镜型和验证过的镜头。
 - 不提交本机配置、令牌、绝对路径、模型权重、音视频、含媒体的工作流包或运行日志。此仓只收文本，支持的后缀见 [提交白名单](<.gitignore>)。
+
+## 许可
+
+本仓原创代码、配置与提示词文本按 [MITNC-1.1](<LICENSE>)（MIT + No Capture License，SPDX：`LicenseRef-MITNC-1.1`）许可。这是 source-available 许可，不是 OSI 开源许可；完整条款及排除范围见 [LICENSE](<LICENSE>)。
+
+第三方依赖、上游源码、模型与外部素材仍适用各自许可，不在本仓许可范围内。
