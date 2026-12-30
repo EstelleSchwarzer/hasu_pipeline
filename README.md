@@ -15,7 +15,7 @@
 
 ## 从空目录开始
 
-需要 Git、Git LFS、Python 3.10+ 和三个私有仓的读取权限。以下命令在同一个父目录执行；先只克隆工程，暂不下载大图。
+需要 Git、Git LFS、Python 3.10+ 和三个公开仓的读取权限。以下命令在同一个父目录执行；先只克隆工程，暂不下载大图。
 
 ```bash
 git lfs install
@@ -37,3 +37,8 @@ python3 hasu_pipeline/tools/check_shot.py event_record_anime_103/episodes/E00/sh
 ## H3 对白工具许可
 
 本次新增的 H3 对白脚本、工作流模板、配置和文档中的原创部分采用 [MITNC-1.0（MIT + No Claude）](LICENSE-MITNC.md)。范围包括 `tools/h3_{motion,sequence,keys,dialogue}.py`、`tools/test_h3_dialogue.py`、`profiles/h3-sv3-motion.json` 和 [对白手册](workflows/h3-dialogue.md)所列的本次新增模板。仓库既有代码、外部模型和插件保留原有权利。
+## 许可
+
+本仓原创代码、配置与提示词文本按 [MITNC-1.1](<LICENSE>)（MIT + No Capture License，SPDX：`LicenseRef-MITNC-1.1`）许可。这是 source-available 许可，不是 OSI 开源许可；完整条款及排除范围见 [LICENSE](<LICENSE>)。
+
+第三方依赖、上游源码、模型与外部素材仍适用各自许可，不在本仓许可范围内。
